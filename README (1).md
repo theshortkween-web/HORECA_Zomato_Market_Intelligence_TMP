@@ -6,7 +6,7 @@
 - **Submitted by:** Shreya Adhikary-GCECTB-R25-2039
 - **Semester:** 3rd
 - **Guide:** Arijit Midya
-- **Academic Year:** 2026-27
+- 
 
 ## Overview
 Exploratory Data Analysis (EDA) on the Zomato restaurant and menu dataset to help plan a new food venture across three areas:
